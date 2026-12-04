@@ -47,7 +47,7 @@ My previous GitHub account is no longer accessible, so I'm continuing here.
 
 ## `GITHUB ACTIVITY`
 
-<img width="92%" src="https://github-readme-stats.vercel.app/api?username=N0CTURNEE&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true" />
+username=N0CTURNEE&show_icons=true&hide_border=true&bg_color=000000&title_color=FFFFFF&text_color=AAAAAA&icon_color=FFFFFF&include_all_commits=true" />
 
 <br/>
 
