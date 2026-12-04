@@ -14,12 +14,10 @@
 
 <div align="center">
 
-## `WHO I AM`
+## `RESETTING THE PATH`
 
-Self-taught developer working across **backend** and **frontend**.
 
-I like understanding how things work, building useful software, and refining the details that make an application feel complete.
-
+My previous GitHub account is no longer accessible, so I'm continuing here.
 </div>
 
 ---
