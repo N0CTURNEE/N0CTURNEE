@@ -3,7 +3,7 @@
 <table width="100%" cellpadding="0" cellspacing="0" border="0">
   <tr>
     <td align="center" valign="middle" bgcolor="#000000">
-      <img src="assets/stag-smoky-breath.gif" width="390" alt="Animated geometric stag emblem" />
+      <img src="assets/stag-smoky-breath.gif" width="100%" alt="Animated geometric stag emblem" />
     </td>
   </tr>
 </table>
