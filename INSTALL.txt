@@ -1,20 +1,25 @@
-N0CTURNE — Monochrome GitHub profile
+N0CTURNE — Vauth-inspired profile README
+
+Design notes:
+- The header is one unified black animated GIF.
+- The stag animation is composited INSIDE the header canvas (not displayed in a separate column).
+- The visual direction takes inspiration from Vauth's centered, graphic-led profile layout and stat sections, without copying its README.
+- The README uses relative paths for all local assets.
 
 Files:
 - README.md
 - OLD.md
-- assets/header.gif          (animated dotted-wave hero banner)
-- assets/header.svg          (previous static header)
+- assets/header.gif       (main animated black header)
+- assets/header.svg       (static fallback)
 - assets/monochrome-mark.svg
-- assets/stag-smoky-breath.gif
+- assets/stag-smoky-breath.gif (original standalone stag animation)
 
 Install:
-1. Create a PUBLIC repository named exactly N0CTURNEE.
-2. Upload README.md and OLD.md to the repository root.
+1. Open your public profile repository: N0CTURNEE.
+2. Replace its README.md with this README.md.
 3. Upload the complete assets folder to the repository root.
-4. Keep the assets folder and filenames unchanged.
+4. Keep filenames and folder paths unchanged.
 5. Commit the changes.
 
-The README uses relative paths for its local images. The animated header is a GIF
-because GitHub README files do not execute React components or custom JavaScript.
-Technology badges and GitHub activity cards are loaded from external services.
+Note:
+GitHub profile READMEs support Markdown and selected HTML, but they do not execute React components. The ShapeWaves / MetaBalls-inspired motion is therefore represented as a pre-rendered animated header asset.
