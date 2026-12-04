@@ -1,63 +1,94 @@
+ <div align="center">
+
 # N0CTURNE
 
-### `Developer · Builder · Continuous Learner`
+### SOFTWARE DEVELOPER · BUILDER · EXPLORER
 
-> Building things, breaking limits, and learning something new along the way.
+*Into the unknown. Beyond the ordinary.*
 
----
+<br/>
 
-## About Me
+[![GitHub](https://img.shields.io/badge/GitHub-N0CTURNEE-181717?style=flat-square&logo=github)](https://github.com/N0CTURNEE)
+![Status](https://img.shields.io/badge/Status-Active-8A8F98?style=flat-square)
 
-I'm a self-taught developer with a passion for technology, software engineering, and building meaningful digital experiences.
-
-My journey revolves around exploring different technologies, understanding how things work under the hood, and turning ideas into real-world projects.
-
-This account marks a fresh start. My previous GitHub account is no longer accessible, so I'm rebuilding my development journey here — with new ideas, new projects, and the same curiosity.
-
-- Exploring both **Backend and Frontend Development**
-- Interested in software architecture and problem-solving
-- Learning by building real-world projects
-- Always experimenting with new technologies and tools
+</div>
 
 ---
 
-## Tech Stack & Technologies
+## `01` — ABOUT
+
+I'm a self-taught developer interested in software engineering, application development, and exploring how technology works beneath the surface.
+
+I work across different areas of development, from building user interfaces to developing backend logic and working with databases.
+
+I value clean code, practical problem-solving, experimentation, and continuous improvement.
+
+> **A new identity. A fresh start. The same ambition.**
+
+This account is the beginning of a new chapter. My previous GitHub account is no longer accessible, so I'm starting over here — bringing my experience, projects, and curiosity into a new space.
+
+---
+
+## `02` — TECHNOLOGIES
 
 **Languages & Frameworks**
 
-| Technology | Experience |
-|---|---|
-| Python | Working Experience |
-| JavaScript | Working Experience |
-| React | Working Experience |
-| Dart | Working Experience |
-| Flutter | Working Experience |
-| C++ | Basic Experience |
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,react,dart,flutter,cpp&theme=dark" />
+</p>
 
-**Databases & Tools**
+| Technology | Focus |
+|:---|:---|
+| Python | Application & Backend Development |
+| JavaScript | Programming & Web Development |
+| React | Frontend Development |
+| Dart | Application Development |
+| Flutter | Cross-platform Development |
+| C++ | Basic Programming Experience |
 
-- Database Technologies
+**Databases & Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
+
+- Database concepts and working with databases
 - Git & GitHub
-- Development Tools & Environments
-- APIs & Backend Technologies
-- Modern Development Workflows
+- Development environments and tooling
+- APIs and backend workflows
 
 ---
 
-## Current Mindset
+## `03` — PHILOSOPHY
 
 ```text
-Learn → Build → Experiment → Improve → Repeat
+Curiosity drives exploration.
+Experimentation creates experience.
+Consistency builds expertise.
 ```
 
-I believe great developers are not defined by how many technologies they know, but by their ability to learn, adapt, and solve problems.
+I don't believe development is about knowing every technology.
+
+It's about understanding problems, learning continuously, and having the ability to build something meaningful.
 
 ---
 
-## Connect
+## `04` — CURRENT DIRECTION
 
-- GitHub: [@N0CTURNEE](https://github.com/N0CTURNEE)
+- Exploring software engineering.
+- Building practical applications.
+- Improving frontend and backend skills.
+- Expanding knowledge of databases and system design.
+- Experimenting with new technologies.
 
 ---
 
-<sub>NOCTURNE — A new chapter. Same ambition. Endless possibilities.</sub>
+<div align="center">
+
+### NOCTURNE
+
+`REBUILD · REFACTOR · REINVENT`
+
+*The next chapter starts here.*
+
+</div>
