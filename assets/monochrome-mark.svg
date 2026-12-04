@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="104" viewBox="0 0 560 104" fill="none">
+<rect x="1" y="1" width="558" height="102" rx="9" fill="#050505" stroke="#777777"/>
+<path d="M20 18H540" stroke="#FFFFFF" stroke-opacity=".22"/>
+<path d="M20 86H540" stroke="#FFFFFF" stroke-opacity=".22"/>
+<path d="M32 30L48 18L64 30V67L48 79L32 67V30Z" stroke="#FFFFFF" stroke-width="1.5"/>
+<path d="M39 34H45L57 61V34H63V66H56L45 42V66H39V34Z" fill="#FFFFFF"/>
+<text x="82" y="48" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" letter-spacing="4">N0CTURNE</text>
+<text x="83" y="68" fill="#999999" font-family="Arial, Helvetica, sans-serif" font-size="9" letter-spacing="3">BUILT WITH INTENT</text>
+<text x="522" y="58" text-anchor="end" fill="#777777" font-family="Arial, Helvetica, sans-serif" font-size="10" letter-spacing="2">EST. IN CURIOSITY</text>
+</svg>

@@ -1,15 +1,19 @@
-N0CTURNE — BLACK & WHITE PROFILE
+N0CTURNE — Vauth-inspired monochrome profile
 
-Included:
+Files:
 - README.md
-- assets/deer-animation.gif (your original animation)
-- assets/divider.svg
+- OLD.md
+- assets/header.svg
+- assets/monochrome-mark.svg
+- assets/stag-smoky-breath.gif
 
 Install:
 1. Create a PUBLIC repository named exactly N0CTURNEE.
-2. Upload README.md and the complete assets folder to the repository root.
-3. Keep the folder structure unchanged.
-4. Commit the files.
+2. Upload README.md and OLD.md to the repository root.
+3. Upload the complete assets folder to the repository root.
+4. Keep the assets folder and filenames unchanged.
+5. Commit the changes.
 
-The deer animation is embedded directly in README.md from assets/deer-animation.gif.
+The README uses relative image paths for the header, mark, and animated stag.
+GitHub statistics and profile-view images load from external services.
 No project repositories are required.

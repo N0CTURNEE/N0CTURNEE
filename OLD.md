@@ -1,12 +1,5 @@
-# N0CTURNE — Archive
+# Previous profile versions
 
-This file is reserved for previous versions of the profile README and notable changes to its presentation.
+This file is reserved for archived versions of the N0CTURNE profile.
 
-## Profile history
-
-- **Initial profile** — New GitHub account created after the previous account became inaccessible.
-- **Current identity** — N0CTURNE
-
-## Notes
-
-This archive is intentionally kept separate from the main profile so the public README remains focused and current.
+The current profile design is maintained in `README.md`.
