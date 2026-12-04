@@ -1,90 +1,98 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="N0CTURNE — Developer profile banner" width="100%" />
+<img src="assets/deer-animation.gif" width="260" alt="Animated geometric deer emblem" />
 
 <br/>
 
-### SOFTWARE DEVELOPER · BACKEND / FRONTEND
+# N0CTURNE
 
-Building with intent. Learning by doing.  
-Focused on clean structure, practical engineering, and continuous improvement.
+**SOFTWARE DEVELOPER**
+
+`BACKEND` &nbsp;·&nbsp; `FRONTEND` &nbsp;·&nbsp; `APPLICATION DEVELOPMENT`
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-N0CTURNEE-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/N0CTURNEE)
+*Quiet focus. Precise work. Continuous evolution.*
+
+<br/>
+
+<img src="assets/divider.svg" width="72%" alt="" />
 
 </div>
 
----
+## ABOUT
 
-## `01 / PROFILE`
+I'm a self-taught software developer interested in building useful, well-structured software.
 
-I'm a self-taught software developer working across **backend and frontend development**.
+I work across backend and frontend development, enjoy understanding how systems fit together, and value code that is clear, maintainable, and built with purpose.
 
-I enjoy understanding how systems work beneath the surface — from application structure and APIs to the interfaces people interact with. My approach is practical: build, test, refine, and keep learning.
-
-- **Primary focus:** Software development
-- **Areas:** Backend · Frontend · Application development
-- **Approach:** Understand the problem, keep the implementation clear, improve through iteration
-
-## `02 / TECHNOLOGY`
+## TECHNOLOGY
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,js,react,dart,flutter,cpp,git,github,vscode&theme=dark&perline=9" alt="Technology stack" />
+![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-111111?style=for-the-badge&logo=dart&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white)
+![VS%20Code](https://img.shields.io/badge/VS%20Code-111111?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
 
-## `03 / PRINCIPLES`
+## ENGINEERING MINDSET
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-**Clarity over complexity**
+**01 — Structure**
 
-Prefer code and systems that are understandable, maintainable, and purposeful.
-
-</td>
-    <td width="50%" valign="top">
-
-**Learn by building**
-
-Turn concepts into working software and use real projects to deepen understanding.
+Build systems with clear boundaries and understandable logic.
 
 </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
-**Respect the details**
+**02 — Craft**
 
-Care about behavior, consistency, structure, and the small decisions that shape quality.
+Pay attention to details, consistency, and the quality of implementation.
 
 </td>
-    <td width="50%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Keep improving**
+**03 — Curiosity**
 
-Treat every build as an opportunity to review assumptions and raise the standard.
+Learn by exploring how things work and turning knowledge into practice.
 
 </td>
-  </tr>
+<td width="50%" valign="top">
+
+**04 — Progress**
+
+Refine, iterate, and improve instead of settling for the first solution.
+
+</td>
+</tr>
 </table>
 
-## `04 / CURRENT DIRECTION`
+## CURRENT FOCUS
 
-Exploring and improving my skills in software architecture, backend systems, and modern application development.
-
-<img src="assets/section-rule.svg" alt="" width="100%" />
+Deepening my skills in software engineering, backend development, and modern application architecture.
 
 <div align="center">
 
-<sub>NO SHORTCUTS. JUST CRAFT.</sub>
+<img src="assets/divider.svg" width="72%" alt="" />
 
 <br/>
 
-<img src="assets/monogram.svg" alt="N0CTURNE monogram" width="42" />
+**LESS NOISE. MORE PURPOSE.**
+
+<br/>
 
 <sub>© N0CTURNE</sub>
 

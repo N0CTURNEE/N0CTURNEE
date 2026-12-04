@@ -1,20 +1,15 @@
-N0CTURNE — GitHub Profile README
+N0CTURNE — BLACK & WHITE PROFILE
 
-FILES
+Included:
 - README.md
-- assets/hero.svg
-- assets/monogram.svg
-- assets/section-rule.svg
+- assets/deer-animation.gif (your original animation)
+- assets/divider.svg
 
-INSTALL
-1. Create a PUBLIC GitHub repository named exactly: N0CTURNEE
-2. Upload README.md and the entire assets folder to the repository root.
-3. Commit the files.
-4. Open https://github.com/N0CTURNEE
+Install:
+1. Create a PUBLIC repository named exactly N0CTURNEE.
+2. Upload README.md and the complete assets folder to the repository root.
+3. Keep the folder structure unchanged.
+4. Commit the files.
 
-IMPORTANT
-Keep the folder structure intact. The README references the SVG files using relative paths.
-No project repositories are required for this profile README.
-
-EDIT
-You can change the text in README.md at any time. The visual assets are editable SVG files.
+The deer animation is embedded directly in README.md from assets/deer-animation.gif.
+No project repositories are required.
