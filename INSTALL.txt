@@ -1,9 +1,10 @@
-N0CTURNE — Vauth-inspired monochrome profile
+N0CTURNE — Monochrome GitHub profile
 
 Files:
 - README.md
 - OLD.md
-- assets/header.svg
+- assets/header.gif          (animated dotted-wave hero banner)
+- assets/header.svg          (previous static header)
 - assets/monochrome-mark.svg
 - assets/stag-smoky-breath.gif
 
@@ -14,6 +15,6 @@ Install:
 4. Keep the assets folder and filenames unchanged.
 5. Commit the changes.
 
-The README uses relative image paths for the header, mark, and animated stag.
-GitHub statistics and profile-view images load from external services.
-No project repositories are required.
+The README uses relative paths for its local images. The animated header is a GIF
+because GitHub README files do not execute React components or custom JavaScript.
+Technology badges and GitHub activity cards are loaded from external services.
