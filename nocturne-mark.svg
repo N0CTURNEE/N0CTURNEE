@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="520" viewBox="0 0 520 520" fill="none">
+  <defs>
+    <linearGradient id="red" x1="86" y1="72" x2="432" y2="452" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A83245"/>
+      <stop offset="1" stop-color="#3B1019"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="120" y1="112" x2="398" y2="406" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E06A78" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#641C2A" stop-opacity=".2"/>
+    </linearGradient>
+    <filter id="glow" x="30" y="25" width="460" height="470" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+  </defs>
+
+  <circle cx="260" cy="260" r="190" fill="#681B28" fill-opacity=".12" filter="url(#glow)"/>
+  <path d="M260 48 443 154V366L260 472 77 366V154L260 48Z" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M260 82 414 171V349L260 438 106 349V171L260 82Z" stroke="#7D2938" stroke-opacity=".55"/>
+  <path d="M170 343V177H207L312 301V177H350V343H313L208 219V343H170Z" fill="url(#red)"/>
+  <path d="M170 343V177H207L312 301V177H350" stroke="#D66A78" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M260 82V126M414 260H372M260 438V394M106 260H148" stroke="#A83245" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="260" cy="48" r="4" fill="#D66A78"/>
+  <circle cx="443" cy="154" r="4" fill="#D66A78"/>
+  <circle cx="443" cy="366" r="4" fill="#D66A78"/>
+  <circle cx="260" cy="472" r="4" fill="#D66A78"/>
+  <circle cx="77" cy="366" r="4" fill="#D66A78"/>
+  <circle cx="77" cy="154" r="4" fill="#D66A78"/>
+  <text x="260" y="392" text-anchor="middle" fill="#C9A3A8" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="8">N0CTURNE</text>
+</svg>

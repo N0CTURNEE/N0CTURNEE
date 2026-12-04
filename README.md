@@ -1,131 +1,93 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:080808,100:351018&text=N0CTURNE&fontColor=ffffff&fontSize=65&fontAlignY=50&animation=fadeIn&stroke=8A2638&strokeWidth=1" />
+<img src="./nocturne-mark.svg" width="160" alt="N0CTURNE mark" />
 
-### SOFTWARE DEVELOPER · BUILDER · EXPLORER
+# N0CTURNE
 
-*Into the unknown. Beyond the ordinary.*
+**SOFTWARE DEVELOPMENT · CREATIVE ENGINEERING**
+
+`Independent mind. Intentional work. Continuous evolution.`
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-N0CTURNEE-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/N0CTURNEE)
-![Profile Views](https://komarev.com/ghpvc/?username=N0CTURNEE&style=flat-square&color=8A2638&label=PROFILE+VIEWS)
+<a href="https://github.com/N0CTURNEE">
+  <img src="https://img.shields.io/badge/GITHUB-N0CTURNEE-111111?style=for-the-badge&logo=github&logoColor=white&labelColor=111111" alt="GitHub profile" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=N0CTURNEE&style=for-the-badge&color=681b28&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## `01` — ABOUT ME
+###  / PROFILE
 
-I'm a self-taught developer driven by curiosity, experimentation, and the desire to understand how technology works beneath the surface.
+I'm a self-taught developer interested in the craft of building software — from user-facing interfaces to backend logic and the systems that connect them.
 
-My experience spans both frontend and backend development, working with different programming languages, frameworks, databases, and development tools.
+I learn by making things, investigating how they work, and refining them through practice. My work and learning span multiple languages, frameworks, databases, and development tools.
 
-I enjoy exploring new technologies, solving problems, and turning ideas into functional software.
+**A note on this account**
 
-**A new identity. A fresh start. The same ambition.**
-
-My previous GitHub account is no longer accessible. This account represents a new beginning — a place to rebuild, create, experiment, and document the next chapter of my development journey.
+My previous GitHub account is no longer accessible. This profile is a fresh start: a new place to document my work, publish projects, and keep moving forward.
 
 ---
 
-## `02` — TECHNOLOGY STACK
+###  / TOOLKIT
 
 <div align="center">
 
-### Languages & Frameworks
+**LANGUAGES & FRAMEWORKS**
 
-<img src="https://skillicons.dev/icons?i=python,js,react,dart,flutter,cpp&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,js,react,dart,flutter,cpp&theme=dark" alt="Python, JavaScript, React, Dart, Flutter, C++" />
 
-### Development Tools
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
+**DEVELOPMENT ENVIRONMENT**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, Visual Studio Code" />
 
 </div>
 
-### Areas of Experience
-
-| Category | Technologies / Focus |
+| Area | Technologies |
 |:--|:--|
-| Programming | Python, JavaScript, C++ |
-| Frontend | React, JavaScript |
-| Mobile Development | Dart, Flutter |
-| Backend | Python, APIs, Backend Logic |
-| Databases | Database Technologies & Data Management |
-| Tools | Git, GitHub, VS Code, Development Tools |
+| Programming | Python · JavaScript · C++ *(basic)* |
+| Web | React · JavaScript |
+| Cross-platform | Dart · Flutter |
+| Data | Working with databases and data storage |
+| Workflow | Git · GitHub · Development tools |
 
 ---
 
-## `03` — GITHUB STATISTICS
+###  / PRINCIPLES
 
 <div align="center">
 
-<a href="https://github.com/N0CTURNEE">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=N0CTURNEE&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C45B70&icon_color=C45B70&text_color=C9D1D9&rank_icon=github" />
-</a>
-
-<a href="https://github.com/N0CTURNEE">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=N0CTURNEE&layout=compact&hide_border=true&bg_color=0D1117&title_color=C45B70&text_color=C9D1D9" />
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/N0CTURNEE">
-  <img width="80%" src="https://streak-stats.demolab.com?user=N0CTURNEE&theme=dark&hide_border=true&background=0D1117&ring=C45B70&fire=C45B70&currStreakLabel=C45B70" />
-</a>
+| CURIOSITY | CRAFT | CONSISTENCY |
+|:---:|:---:|:---:|
+| Ask better questions. | Build with intention. | Improve through practice. |
 
 </div>
 
+I don't measure progress by the number of technologies on a list. I value understanding, sound decisions, maintainable code, and the ability to turn an idea into something useful.
+
 ---
 
-## `04` — DEVELOPMENT PHILOSOPHY
+###  / NOW
+
+- Building and refining practical software projects.
+- Developing stronger frontend and backend foundations.
+- Exploring databases, APIs, and application architecture.
+- Learning new tools when they solve a real problem.
+
+---
 
 <div align="center">
 
-```text
-Curiosity drives exploration.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:681b28,100:16090c" width="100%" alt="" />
 
-Experimentation creates experience.
+**N0CTURNE**
 
-Consistency builds expertise.
-```
+`BUILD · BREAK · UNDERSTAND · REBUILD`
 
-**Learn deeply. Build deliberately. Improve continuously.**
-
-</div>
-
-I believe software development is not about collecting programming languages or chasing trends.
-
-It's about understanding problems, thinking critically, and having the ability to transform ideas into meaningful solutions.
-
----
-
-## `05` — CURRENT DIRECTION
-
-- Exploring software engineering and application architecture.
-- Building practical frontend and backend projects.
-- Improving programming and problem-solving skills.
-- Expanding knowledge of databases and data management.
-- Experimenting with different technologies and development tools.
-
----
-
-## `06` — CONNECT
-
-<div align="center">
-
-<a href="https://github.com/N0CTURNEE">
-  <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=8A2638&section=footer" />
-
-### N0CTURNE
-
-`REBUILD · REFACTOR · REINVENT`
-
-*The next chapter starts here.*
+<sub>New account. Ongoing journey.</sub>
 
 </div>
