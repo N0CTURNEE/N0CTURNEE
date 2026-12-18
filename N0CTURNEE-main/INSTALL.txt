@@ -1,0 +1,19 @@
+N0CTURNE — monochrome GitHub profile
+
+Files:
+- README.md
+- OLD.md
+- assets/stag-smoky-breath.gif
+- assets/header.svg (legacy; not used by the current README)
+- assets/monochrome-mark.svg (legacy; not used by the current README)
+
+Install:
+1. Open your public profile repository (repository name must match your GitHub username).
+2. Upload README.md to the repository root.
+3. Upload the complete assets folder to the repository root.
+4. Keep the assets folder and filenames unchanged.
+5. Commit the changes.
+
+The README header is a single black table cell with the animated stag centered inside it.
+The React MetaBalls component supplied separately cannot execute inside GitHub README Markdown/HTML; use it in a React website instead.
+GitHub statistics and profile-view images load from external services.

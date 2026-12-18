@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#08090B"/>
+      <stop offset="1" stop-color="#14090C"/>
+    </linearGradient>
+    <linearGradient id="red" x1="110" y1="80" x2="1060" y2="290" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67151F"/>
+      <stop offset=".52" stop-color="#B51F32"/>
+      <stop offset="1" stop-color="#4A1018"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#FFFFFF" stroke-opacity=".045" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="700" y="-100" width="600" height="600" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <circle cx="1040" cy="175" r="170" fill="#8F1728" fill-opacity=".32" filter="url(#glow)"/>
+  <path d="M0 300H1200" stroke="#9D1C2D" stroke-opacity=".5"/>
+  <path d="M0 0H1200V7H0Z" fill="url(#red)"/>
+  <path d="M800 0L1200 0V360H1010L800 0Z" fill="#9B1B2D" fill-opacity=".06"/>
+  <g opacity=".8" stroke="#8C1B2A">
+    <path d="M890 0L1098 360"/>
+    <path d="M950 0L1158 360"/>
+    <path d="M1010 0L1218 360"/>
+  </g>
+  <g transform="translate(84 83)">
+    <path d="M0 0H34L116 112V0H150V176H117L34 64V176H0V0Z" fill="url(#red)"/>
+    <path d="M0 0H34L116 112V0H150" stroke="#E45A68" stroke-width="2" stroke-opacity=".75"/>
+    <path d="M0 176H34V64" stroke="#E45A68" stroke-width="2" stroke-opacity=".55"/>
+  </g>
+  <text x="280" y="157" fill="#F4F1F1" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="8">N0CTURNE</text>
+  <rect x="284" y="184" width="72" height="3" rx="1.5" fill="#B51F32"/>
+  <text x="284" y="226" fill="#B9AEB0" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="4">SOFTWARE DEVELOPER</text>
+  <text x="284" y="263" fill="#756B6D" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="2.5">BACKEND  /  FRONTEND  /  ENGINEERING</text>
+  <text x="1112" y="324" text-anchor="end" fill="#8F777A" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="3">EST. IN CURIOSITY</text>
+</svg>
