@@ -59,6 +59,20 @@ My previous GitHub account is no longer accessible, so I'm continuing here.
 
 <div align="center">
 
+<table width="70%" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+    <td align="center" valign="middle" bgcolor="#000000">
+      <img src="https://raw.githubusercontent.com/N0CTURNEE/N0CTURNEE/main/assets/stag-video.gif" width="100%" alt="White stag in the forest" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+<div align="center">
+
 [![GitHub](https://img.shields.io/badge/GITHUB-N0CTURNEE-111111?style=for-the-badge&logo=github&logoColor=white)](https://github.com/N0CTURNEE)
 [![Profile Views](https://komarev.com/ghpvc/?username=N0CTURNEE&style=for-the-badge&color=111111&label=PROFILE+VIEWS)](https://github.com/N0CTURNEE)
 
