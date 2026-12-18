@@ -4,7 +4,9 @@ Files:
 - README.md
 - OLD.md
 - assets/stag-smoky-breath.gif (header)
-- assets/stag-forest.gif (footer section, next to the tagline)
+- assets/tech-stack.svg (tech stack graphic)
+- assets/footer-panel.svg (footer panel; the stag GIF is embedded inside it)
+- assets/stag-forest.gif (source GIF of the footer panel, not referenced directly)
 - assets/header.svg (legacy; not used by the current README)
 - assets/monochrome-mark.svg (legacy; not used by the current README)
 
